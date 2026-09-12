@@ -15,16 +15,16 @@
 
 GovernIQ, kurumsal verileri tek platform üzerinden yöneten, veri kalitesini analiz eden ve yapay zekâ ile karar desteği sunan modern bir veri yönetişimi platformudur. Bu proje, veri katalogu, kalite yönetimi, AI destekli analizler ve yönetici özetlerini bir arada sunarak organizasyonların veri yönetişimi süreçlerini optimize etmesini sağlar.
 
-## ✨ Özellikler
+##  Özellikler
 
-- 🎯 **Dashboard**: Yönetişim durumu, KPI göstergeleri ve interaktif grafikler
-- 📊 **Veri Kataloğu**: Varlık listesi ve sekme tabanlı detaylı görünüm
-- 🔍 **Veri Kalitesi**: Metrikler ve alan bazlı kalite analizi
-- 🤖 **AI Analiz Merkezi**: Yapay zeka destekli öneriler ve aksiyonlar
-- 💬 **AI Asistan**: Kaynaklı soru-cevap sistemi
-- 📈 **Yönetici Özeti**: Haftalık AI brifingi ve öncelikli aksiyonlar
+-  **Dashboard**: Yönetişim durumu, KPI göstergeleri ve interaktif grafikler
+-  **Veri Kataloğu**: Varlık listesi ve sekme tabanlı detaylı görünüm
+-  **Veri Kalitesi**: Metrikler ve alan bazlı kalite analizi
+-  **AI Analiz Merkezi**: Yapay zeka destekli öneriler ve aksiyonlar
+-  **AI Asistan**: Kaynaklı soru-cevap sistemi
+-  **Yönetici Özeti**: Haftalık AI brifingi ve öncelikli aksiyonlar
 
-## 🚀 Kurulum
+##  Kurulum
 
 ### Gereksinimler
 
@@ -57,7 +57,7 @@ npm run build
 npm run preview
 ```
 
-## 🏗️ Proje Yapısı
+##  Proje Yapısı
 
 ```
 GovernIQ/
@@ -77,7 +77,7 @@ GovernIQ/
 └── package.json         # Proje bağımlılıkları
 ```
 
-## 🛠️ Teknoloji Stack
+##  Teknoloji Stack
 
 - **Frontend**: React 18, TypeScript 5
 - **Build Tool**: Vite 5

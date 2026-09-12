@@ -11,7 +11,7 @@
 
 </div>
 
-## 📖 Hakkında
+##  Hakkında
 
 GovernIQ, kurumsal verileri tek platform üzerinden yöneten, veri kalitesini analiz eden ve yapay zekâ ile karar desteği sunan modern bir veri yönetişimi platformudur. Bu proje, veri katalogu, kalite yönetimi, AI destekli analizler ve yönetici özetlerini bir arada sunarak organizasyonların veri yönetişimi süreçlerini optimize etmesini sağlar.
 

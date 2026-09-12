@@ -1,4 +1,4 @@
-# GovernIQ
+# GovernIQ- KURUMSAL VERİ YÖNETİŞİMİ
 
 <div align="center">
 

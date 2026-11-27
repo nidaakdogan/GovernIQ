@@ -1,15 +1,5 @@
-# GovernIQ- KURUMSAL VERİ YÖNETİŞİMİ
+# GovernIQ- Yapay Zeka Destekli Kurumsal Veri Yönetişimi ve Analiz Platformu
 
-<div align="center">
-
-**Kurumsal Veri Yönetişimi ve Analitik Platformu**
-
-[![React](https://img.shields.io/badge/React-18.2.0-61DAFB?style=flat-square&logo=react&logoColor=white)](https://reactjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0.0-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-5.0.0-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
-
-</div>
 
 ##  Hakkında
 
